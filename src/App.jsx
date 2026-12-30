@@ -11,6 +11,7 @@ function App() {
   </div>
 </nav>
       <header>
+        <img src="/profile.jpg" alt="Monindra Roy" className="profile-photo" />
         <h1>Monindra Roy</h1>
         <p>ML student from Bangladesh</p>
       </header>
