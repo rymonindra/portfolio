@@ -1,6 +1,15 @@
 function App() {
   return (
     <div className="portfolio">
+      <nav>
+  <span className="logo">MR</span>
+  <div className="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
       <header>
         <h1>Monindra Roy</h1>
         <p>ML student from Bangladesh</p>
@@ -51,7 +60,11 @@ function App() {
     LinkedIn: <a href="https://www.linkedin.com/in/monindra-roy/" target="_blank" rel="noreferrer">linkedin.com/in/monindra-roy</a>
   </p>
 </section>
-    </div>
+    
+    <footer>
+  <p>© 2026 Monindra Roy. Built with React.</p>
+</footer>
+  </div>
   )
 }
 
