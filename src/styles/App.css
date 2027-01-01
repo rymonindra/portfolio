@@ -1487,3 +1487,14 @@ html { scroll-padding-top: calc(var(--nav-offset) + 16px); }
 @media (max-width: 380px) {
   :root { --nav-offset: 168px; }
 }
+
+/* CV download and social icon links */
+.btn-cv { display: inline-flex; align-items: center; gap: 0.5rem; transition: all 0.8s ease; }
+.cv-icon { width: 1.1em; height: 1.1em; flex: none; }
+.social-icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border-radius: 999px; transition: transform 0.8s ease, box-shadow 0.8s ease, background-color 0.8s ease; }
+.social-icon-link:hover, .social-icon-link:focus-visible { transform: scale(1.12); box-shadow: 0 0 18px rgba(56, 189, 248, 0.65); }
+.social-icon-img, .social-icon-svg { width: 1.6rem; height: 1.6rem; display: block; }
+.social-icon-github { filter: invert(1); }
+.contact-email-link { display: inline-flex; align-items: center; gap: 0.5rem; transition: all 0.8s ease; }
+.contact-email-link:hover { text-shadow: 0 0 14px rgba(56, 189, 248, 0.8); }
+.contact-links { align-items: center; flex-wrap: wrap; }
