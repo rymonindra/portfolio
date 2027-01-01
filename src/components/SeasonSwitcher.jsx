@@ -1,5 +1,13 @@
 import { seasonOptions } from '../data/portfolioData.js'
 
+const seasonIcons = {
+  winter: '❄',
+  rain: '🌧',
+  spring: '🌸',
+  autumn: '🍂',
+  off: '✕',
+}
+
 export default function SeasonSwitcher({ season, onChooseSeason }) {
   return (
     <div className="season-switcher" role="group" aria-label="Season mode">
@@ -12,7 +20,8 @@ export default function SeasonSwitcher({ season, onChooseSeason }) {
           aria-pressed={season === option.value}
           onClick={() => onChooseSeason(option.value)}
         >
-          {option.label}
+          <span className="season-icon" aria-hidden="true">{seasonIcons[option.value]}</span>
+          <span className="season-label">{option.label}</span>
         </button>
       ))}
     </div>
