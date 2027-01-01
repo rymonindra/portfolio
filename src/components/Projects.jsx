@@ -1,12 +1,15 @@
 import { projects } from '../data/portfolioData.js'
+import useTilt from '../hooks/useTilt.js'
 
 export default function Projects() {
+  const tilt = useTilt()
+
   return (
     <section id="projects" className="section reveal">
       <h2 className="section-title">Projects</h2>
       <div className="projects-grid">
         {projects.map((project) => (
-          <article className="project-card reveal" key={project.title}>
+          <article className="project-card reveal" key={project.title} {...tilt}>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
             <div className="tags">
