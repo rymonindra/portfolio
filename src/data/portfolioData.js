@@ -13,7 +13,7 @@ export const socialLinks = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/monindra-roy/' },
 ]
 
-export const contactEmail = 'monindraroy2000@gmail.com'
+export const contactEmail = 'rymonindra@gmail.com'
 
 export const seasonOptions = [
   { value: 'winter', label: 'Snow' },
@@ -70,10 +70,16 @@ export const projects = [
     link: 'https://github.com/rymonindra/telecom-churn-prediction',
   },
   {
-    title: 'Leaf Disease Classification',
+    title: 'Multiple Leaf Disease Classification',
     description:
-      'Deep learning image classification to identify leaf diseases in bottle gourd, papaya, and tomato plants, applying computer vision to agriculture in Bangladesh.',
+      'Deep learning classification of multiple leaf diseases across bottle gourd, papaya, and tomato plants (19 classes), applying computer vision to agriculture in Bangladesh.',
     tags: ['PyTorch', 'Computer Vision', 'Deep Learning'],
+  },
+  {
+    title: 'Weather Forecasting Research',
+    description:
+      'Machine learning research on weather forecasting in Bangladesh using historical weather station data, with a focus on cold-wave prediction.',
+    tags: ['Python', 'Machine Learning', 'Data Analysis'],
   },
   {
     title: 'Personal Portfolio Website',
