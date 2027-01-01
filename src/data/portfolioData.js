@@ -72,7 +72,7 @@ export const projects = [
   {
     title: 'Agri-Vision — Multiple Leaf Disease Classification',
     description:
-      'Deep learning classification of multiple leaf diseases across bottle gourd, papaya, and tomato plants (19 classes), applying computer vision to agriculture in Bangladesh.',
+      'Deep learning classification of 19 leaf disease classes across bottle gourd, papaya, and tomato using ConvNeXt-Tiny in PyTorch, trained on 3,753 deduplicated images with a stratified 70/15/15 split, capped oversampling, two-stage fine-tuning, MixUp and Grad-CAM analysis. Held-out test accuracy 77.26% with TTA (macro F1 0.7308, macro AUC 0.9849).',
     tags: ['PyTorch', 'ConvNeXt-Tiny', 'Computer Vision', 'Deep Learning'],
   },
   {
