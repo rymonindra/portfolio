@@ -1,12 +1,15 @@
 import { skillGroups } from '../data/portfolioData.js'
+import useTilt from '../hooks/useTilt.js'
 
 export default function Skills() {
+  const tilt = useTilt()
+
   return (
     <section id="skills" className="section reveal">
       <h2 className="section-title">Skills</h2>
       <div className="skills-grid">
         {skillGroups.map((group) => (
-          <div className="skill-card reveal" key={group.title}>
+          <div className="skill-card reveal" key={group.title} {...tilt}>
             <h3>{group.title}</h3>
             <ul>
               {group.skills.map((skill) => (
