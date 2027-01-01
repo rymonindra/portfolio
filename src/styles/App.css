@@ -1488,7 +1488,7 @@ html { scroll-padding-top: calc(var(--nav-offset) + 16px); }
   :root { --nav-offset: 168px; }
 }
 
-} /* CV download and social icon links */
+ /* CV download and social icon links */
 .btn-cv { display: inline-flex; align-items: center; gap: 0.5rem; transition: all 0.8s ease; }
 .cv-icon { width: 1.1em; height: 1.1em; flex: none; }
 .social-icon-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border-radius: 999px; transition: transform 0.8s ease, box-shadow 0.8s ease, background-color 0.8s ease; }
