@@ -17,11 +17,11 @@ export default function SeasonSwitcher({ season, onChooseSeason }) {
           type="button"
           className={season === option.value ? 'season-btn active' : 'season-btn'}
           aria-label={`${option.label} season mode`}
+          title={`${option.label} season mode`}
           aria-pressed={season === option.value}
           onClick={() => onChooseSeason(option.value)}
         >
           <span className="season-icon" aria-hidden="true">{seasonIcons[option.value]}</span>
-          <span className="season-label">{option.label}</span>
         </button>
       ))}
     </div>
