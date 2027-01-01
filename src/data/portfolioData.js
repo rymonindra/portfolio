@@ -13,7 +13,7 @@ export const socialLinks = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/monindra-roy/' },
 ]
 
-export const contactEmail = 'rymonindra@gmail.com'
+export const contactEmail = 'rymonindra@gmail.com'; export const cvUrl = import.meta.env.BASE_URL + 'Monindra_Roy_CV.pdf'
 
 export const seasonOptions = [
   { value: 'winter', label: 'Snow' },
@@ -45,7 +45,7 @@ export const techStack = [
   { name: 'VS Code', icon: devicon('vscode') },
   { name: 'Node.js', icon: devicon('nodejs') },
   { name: 'Vite', icon: devicon('vitejs') },
-  { name: 'Azure', icon: devicon('azure') },
+  { name: 'Azure', icon: devicon('azure') }, { name: 'FastAPI', icon: devicon('fastapi') }, { name: 'MongoDB', icon: devicon('mongodb') },
 ]
 
 export const skillGroups = [
@@ -54,7 +54,7 @@ export const skillGroups = [
     title: 'Machine Learning',
     skills: ['Computer Vision', 'Deep Learning', 'PyTorch', 'NumPy', 'Pandas', 'scikit-learn', 'Matplotlib', 'Data Analysis'],
   },
-  { title: 'Web', skills: ['React', 'HTML', 'CSS'] },
+  { title: 'Web / Backend', skills: ['React', 'HTML', 'CSS', 'FastAPI', 'MongoDB (database)'] },
   {
     title: 'Tools',
     skills: ['Git', 'GitHub', 'VS Code', 'Jupyter', 'Kaggle', 'Node.js', 'Vite', 'Azure ML (learning)'],
