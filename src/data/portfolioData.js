@@ -22,6 +22,30 @@ export const seasonOptions = [
   { value: 'off', label: 'Off' },
 ]
 
+const devicon = (name) =>
+  `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${name}-original.svg`
+
+export const techStack = [
+  { name: 'Python', icon: devicon('python') },
+  { name: 'JavaScript', icon: devicon('javascript') },
+  { name: 'HTML5', icon: devicon('html5') },
+  { name: 'CSS3', icon: devicon('css3') },
+  { name: 'React', icon: devicon('react') },
+  { name: 'PyTorch', icon: devicon('pytorch') },
+  { name: 'NumPy', icon: devicon('numpy') },
+  { name: 'Pandas', icon: devicon('pandas') },
+  { name: 'scikit-learn', icon: devicon('scikitlearn') },
+  { name: 'Matplotlib', icon: devicon('matplotlib') },
+  { name: 'Jupyter', icon: devicon('jupyter') },
+  { name: 'Kaggle', icon: devicon('kaggle') },
+  { name: 'Git', icon: devicon('git') },
+  { name: 'GitHub', icon: devicon('github') },
+  { name: 'VS Code', icon: devicon('vscode') },
+  { name: 'Node.js', icon: devicon('nodejs') },
+  { name: 'Vite', icon: devicon('vitejs') },
+  { name: 'Azure', icon: devicon('azure') },
+]
+
 export const skillGroups = [
   {
     title: 'Programming',
@@ -29,7 +53,7 @@ export const skillGroups = [
   },
   {
     title: 'Machine Learning',
-    skills: ['scikit-learn', 'Data Analysis'],
+    skills: ['PyTorch', 'NumPy', 'Pandas', 'scikit-learn', 'Matplotlib', 'Data Analysis'],
   },
   {
     title: 'Web',
@@ -37,7 +61,7 @@ export const skillGroups = [
   },
   {
     title: 'Tools',
-    skills: ['GitHub', 'VS Code', 'Azure ML (learning)'],
+    skills: ['Git', 'GitHub', 'VS Code', 'Jupyter', 'Kaggle', 'Node.js', 'Vite', 'Azure ML (learning)'],
   },
 ]
 
