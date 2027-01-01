@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-export default function useRotatingWord(words, intervalMs = 2000) {
+export default function useRotatingWord(words, intervalMs = 3200) {
   const [wordIndex, setWordIndex] = useState(0)
 
   useEffect(() => {
