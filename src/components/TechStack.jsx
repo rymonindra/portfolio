@@ -10,10 +10,12 @@ export default function TechStack() {
           <div
             className="tech-item reveal"
             key={tech.name}
+            role="img"
+            aria-label={tech.name}
+            title={tech.name}
             style={{ transitionDelay: `${index * 60}ms` }}
           >
             <img className="tech-icon" src={tech.icon} alt={tech.name} loading="lazy" />
-            <span className="tech-name">{tech.name}</span>
           </div>
         ))}
       </div>
