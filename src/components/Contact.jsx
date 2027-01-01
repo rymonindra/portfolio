@@ -4,6 +4,7 @@ import SocialIcon, { CvIcon } from './SocialIcon.jsx'
 export default function Contact() {
   return (
     <section id="contact" className="section contact reveal">
+      <p className="section-eyebrow">05 - Contact</p>
       <h2 className="section-title">Contact</h2>
       <p>Feel free to reach out to me.</p>
       <div className="contact-links">

@@ -3,6 +3,7 @@ import { techStack } from '../data/portfolioData.js'
 export default function TechStack() {
   return (
     <section id="tech-stack" className="section reveal">
+      <p className="section-eyebrow">04 - Tech Stack</p>
       <h2 className="section-title">Tech Stack</h2>
       <div className="tech-row">
         {techStack.map((tech, index) => (

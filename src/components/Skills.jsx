@@ -6,6 +6,7 @@ export default function Skills() {
 
   return (
     <section id="skills" className="section reveal">
+      <p className="section-eyebrow">02 - Skills</p>
       <h2 className="section-title">Skills</h2>
       <div className="skills-grid skills-groups">
         {skillGroups.map((group) => (
