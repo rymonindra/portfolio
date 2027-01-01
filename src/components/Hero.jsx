@@ -9,12 +9,12 @@ export default function Hero() {
     <header className="hero">
       <img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Monindra Roy" className="profile-photo" />
       <h1>Monindra Roy</h1>
-      <p className="subtitle">ML Student | Python, Machine Learning & React</p>
+      <p className="subtitle">ML Student | Computer Vision, Python & React</p>
       <p className="rotating-line">
         I am learning{' '}
         <span className="rotating-word" key={word}>{word}</span>
       </p>
-      <p className="hero-text">I build machine learning projects and web apps, and I am learning Azure ML.</p>
+      <p className="hero-text">I build machine learning and computer vision projects and web apps, and I am learning Azure ML.</p>
       <div className="hero-buttons">
         <a className="btn btn-primary" href="#projects">View Projects</a>
         <a className="btn btn-secondary" href="#contact">Contact Me</a>
