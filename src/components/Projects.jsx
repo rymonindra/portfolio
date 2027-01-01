@@ -17,7 +17,9 @@ export default function Projects() {
                 <span className="tag" key={tag}>{tag}</span>
               ))}
             </div>
-            <a className="project-link" href={project.link} target="_blank" rel="noreferrer">View on GitHub</a>
+            {project.link && (
+              <a className="project-link" href={project.link} target="_blank" rel="noreferrer">View on GitHub</a>
+            )}
           </article>
         ))}
       </div>
