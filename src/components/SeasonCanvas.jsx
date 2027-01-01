@@ -19,24 +19,32 @@ export default function SeasonCanvas({ season }) {
         ? ['#f9a8d4', '#f472b6', '#fbcfe8', '#86efac']
         : ['#fb923c', '#f59e0b', '#b45309', '#dc2626']
 
-    const makeParticle = () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      size: season === 'rain' ? 1 : 2 + Math.random() * 4,
-      speed:
-        season === 'rain'
-          ? 9 + Math.random() * 6
-          : season === 'winter'
-            ? 0.6 + Math.random() * 1.4
-            : 0.7 + Math.random() * 1.2,
-      sway: Math.random() * Math.PI * 2,
-      swaySpeed: 0.008 + Math.random() * 0.02,
-      rotation: Math.random() * Math.PI * 2,
-      spin: (Math.random() - 0.5) * 0.03,
-      opacity: 0.35 + Math.random() * 0.6,
-      length: 12 + Math.random() * 14,
-      color: colors[Math.floor(Math.random() * colors.length)],
-    })
+    const makeParticle = () => {
+      const size = season === 'rain' ? 1 : season === 'winter' ? 1.2 + Math.random() * 3.8 : 2 + Math.random() * 4
+      return {
+        x: Math.random() * width,
+        y: Math.random() * height,
+        size,
+        speed:
+          season === 'rain'
+            ? 6.5 + Math.random() * 4
+            : season === 'winter'
+              ? 0.25 + size * 0.16 + Math.random() * 0.25
+              : 0.35 + Math.random() * 0.7,
+        sway: Math.random() * Math.PI * 2,
+        swaySpeed: 0.004 + Math.random() * 0.012,
+        rotation: Math.random() * Math.PI * 2,
+        spin: (Math.random() - 0.5) * 0.015,
+        opacity:
+          season === 'rain'
+            ? 0.18 + Math.random() * 0.45
+            : season === 'winter'
+              ? Math.min(0.95, 0.25 + size * 0.14)
+              : 0.35 + Math.random() * 0.6,
+        length: 18 + Math.random() * 20,
+        color: colors[Math.floor(Math.random() * colors.length)],
+      }
+    }
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
@@ -57,7 +65,8 @@ export default function SeasonCanvas({ season }) {
         p.sway += p.swaySpeed
         p.rotation += p.spin
         p.y += p.speed
-        if (season !== 'rain') p.x += Math.sin(p.sway) * 0.8
+        if (season === 'winter') p.x += Math.sin(p.sway) * 1.0 + 0.12
+        else if (season !== 'rain') p.x += Math.sin(p.sway) * 0.7
         if (p.y > height + 20) {
           p.y = -20
           p.x = Math.random() * width
