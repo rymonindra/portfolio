@@ -901,3 +901,145 @@ body {
     font-size: 12px;
   }
 }
+
+/* Realistic slow-motion vibe */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+.nav-links a,
+.social-links a,
+.contact-links a,
+.project-link {
+  transition: color 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-links a::after {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), background 0.8s cubic-bezier(0.22, 1, 0.36, 1), color 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+.season-btn {
+  transition: background 0.8s cubic-bezier(0.22, 1, 0.36, 1), color 0.8s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.skill-card,
+.project-card {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.9s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1), filter 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(36px) scale(0.98);
+  filter: blur(6px);
+  transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1), transform 1.1s cubic-bezier(0.22, 1, 0.36, 1), filter 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform, filter;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+.skills-grid .skill-card:nth-child(2) { transition-delay: 0.12s; }
+.skills-grid .skill-card:nth-child(3) { transition-delay: 0.24s; }
+.skills-grid .skill-card:nth-child(4) { transition-delay: 0.36s; }
+.projects-grid .project-card:nth-child(2) { transition-delay: 0.18s; }
+
+.hero {
+  animation-duration: 22s;
+}
+
+.profile-photo {
+  animation-duration: 6s;
+}
+
+.hero h1 {
+  background-size: 200% 100%;
+  animation: nameGradient 10s ease-in-out infinite;
+}
+
+@keyframes nameGradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.rotating-word {
+  animation-duration: 0.9s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes wordIn {
+  from { opacity: 0; transform: translateY(14px); filter: blur(4px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
+.desk-scene {
+  animation: deskFloat 7s ease-in-out infinite alternate;
+}
+
+@keyframes deskFloat {
+  from { transform: translateY(0) rotate(-0.3deg); }
+  to { transform: translateY(-10px) rotate(0.3deg); }
+}
+
+.desk-3d {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.chip {
+  animation-duration: 7s;
+  animation-timing-function: ease-in-out;
+}
+
+.chip-python { animation-duration: 6s; }
+.chip-react { animation-duration: 8s; animation-delay: 1.1s; }
+.chip-ml { animation-duration: 9s; animation-delay: 2s; }
+
+@keyframes floatChip {
+  0%, 100% { transform: translateY(0) translateZ(70px); }
+  50% { transform: translateY(-9px) translateZ(70px); }
+}
+
+.screen {
+  animation-duration: 5s;
+}
+
+.cursor {
+  animation-duration: 1.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
