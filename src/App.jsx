@@ -5,6 +5,7 @@ import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
+import TechStack from './components/TechStack.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import BackToTop from './components/BackToTop.jsx'
@@ -26,6 +27,7 @@ function App() {
         <About />
         <Skills />
         <Projects />
+        <TechStack />
         <Contact />
       </main>
       <Footer />
