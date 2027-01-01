@@ -12,12 +12,19 @@ export default function SeasonCanvas({ season }) {
     let width = 0
     let height = 0
     let particles = []
+    let bursts = []
     let frame = 0
 
     const colors =
       season === 'spring'
         ? ['#f9a8d4', '#f472b6', '#fbcfe8', '#86efac']
         : ['#fb923c', '#f59e0b', '#b45309', '#dc2626']
+
+    const burstColor = () => {
+      if (season === 'winter') return '#ffffff'
+      if (season === 'rain' || season === 'off') return '#7dd3fc'
+      return colors[Math.floor(Math.random() * colors.length)]
+    }
 
     const makeParticle = () => {
       const size = season === 'rain' ? 1 : season === 'winter' ? 1.2 + Math.random() * 3.8 : 2 + Math.random() * 4
@@ -59,6 +66,24 @@ export default function SeasonCanvas({ season }) {
       particles = Array.from({ length: season === 'off' ? 0 : count }, makeParticle)
     }
 
+    const onClick = (event) => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+      for (let i = 0; i < 14; i += 1) {
+        const angle = (Math.PI * 2 * i) / 14 + Math.random() * 0.4
+        const velocity = 0.8 + Math.random() * 1.8
+        bursts.push({
+          x: event.clientX,
+          y: event.clientY,
+          vx: Math.cos(angle) * velocity,
+          vy: Math.sin(angle) * velocity - 0.6,
+          size: 1.5 + Math.random() * 3,
+          life: 1,
+          color: burstColor(),
+        })
+      }
+      if (bursts.length > 220) bursts = bursts.slice(-220)
+    }
+
     const draw = () => {
       ctx.clearRect(0, 0, width, height)
       particles.forEach((p) => {
@@ -86,7 +111,7 @@ export default function SeasonCanvas({ season }) {
           ctx.strokeStyle = `rgba(125, 211, 252, ${p.opacity})`
           ctx.lineWidth = 1.4
           ctx.stroke()
-        } else {
+        } else if (season !== 'off') {
           ctx.save()
           ctx.translate(p.x, p.y)
           ctx.rotate(p.rotation)
@@ -99,15 +124,33 @@ export default function SeasonCanvas({ season }) {
           ctx.globalAlpha = 1
         }
       })
+
+      bursts = bursts.filter((b) => b.life > 0)
+      bursts.forEach((b) => {
+        b.x += b.vx
+        b.y += b.vy
+        b.vy += 0.03
+        b.vx *= 0.985
+        b.life -= 0.014
+        ctx.beginPath()
+        ctx.arc(b.x, b.y, b.size, 0, Math.PI * 2)
+        ctx.globalAlpha = Math.max(0, b.life)
+        ctx.fillStyle = b.color
+        ctx.fill()
+        ctx.globalAlpha = 1
+      })
+
       frame = requestAnimationFrame(draw)
     }
 
     resize()
-    if (season !== 'off') frame = requestAnimationFrame(draw)
+    frame = requestAnimationFrame(draw)
     window.addEventListener('resize', resize)
+    window.addEventListener('click', onClick)
     return () => {
       cancelAnimationFrame(frame)
       window.removeEventListener('resize', resize)
+      window.removeEventListener('click', onClick)
       ctx.clearRect(0, 0, width, height)
     }
   }, [season])
