@@ -28,7 +28,7 @@ const devicon = (name) =>
 
 export const techStack = [
   { name: 'Python', icon: devicon('python') },
-  { name: 'JavaScript', icon: devicon('javascript') },
+  { name: 'JavaScript', icon: devicon('javascript') }, { name: 'C++', icon: devicon('cplusplus') },
   { name: 'HTML5', icon: devicon('html5') },
   { name: 'CSS3', icon: devicon('css3') },
   { name: 'React', icon: devicon('react') },
@@ -49,7 +49,7 @@ export const techStack = [
 ]
 
 export const skillGroups = [
-  { title: 'Programming', skills: ['Python', 'JavaScript'] },
+  { title: 'Programming', skills: ['Python', 'JavaScript', 'C++'] },
   {
     title: 'Machine Learning',
     skills: ['Computer Vision', 'Deep Learning', 'PyTorch', 'NumPy', 'Pandas', 'scikit-learn', 'Matplotlib', 'Data Analysis'],
@@ -70,10 +70,10 @@ export const projects = [
     link: 'https://github.com/rymonindra/telecom-churn-prediction',
   },
   {
-    title: 'Multiple Leaf Disease Classification',
+    title: 'Agri-Vision — Multiple Leaf Disease Classification',
     description:
       'Deep learning classification of multiple leaf diseases across bottle gourd, papaya, and tomato plants (19 classes), applying computer vision to agriculture in Bangladesh.',
-    tags: ['PyTorch', 'Computer Vision', 'Deep Learning'],
+    tags: ['PyTorch', 'ConvNeXt-Tiny', 'Computer Vision', 'Deep Learning'],
   },
   {
     title: 'Weather Forecasting Research',
