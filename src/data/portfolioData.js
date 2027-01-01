@@ -6,7 +6,7 @@ export const navLinks = [
   { label: 'Contact', href: '#contact' },
 ]
 
-export const rotatingWords = ['Machine Learning', 'Computer Vision', 'React', 'Python', 'Azure ML']
+export const rotatingWords = ['Machine Learning', 'Computer Vision', 'Python', 'Azure ML']
 
 export const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/rymonindra' },
