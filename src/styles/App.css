@@ -1756,3 +1756,55 @@ p { color: var(--muted); max-width: 68ch; }
 @media (max-width: 900px) {
   .hero { align-items: center; text-align: center; }
 }
+
+/* Tech Stack: icons only, close together, no cards or visible names */
+.tech-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 12px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 6px 0 2px;
+}
+.tech-item {
+  width: auto;
+  height: auto;
+  padding: 4px;
+  gap: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.tech-item::before {
+  top: 50%;
+  width: 42px;
+  height: 42px;
+  transform: translate(-50%, -50%);
+}
+.tech-icon {
+  width: 30px;
+  height: 30px;
+}
+.tech-name {
+  display: none;
+}
+.tech-item:hover {
+  transform: translateY(-3px) scale(1.1);
+}
+@media (max-width: 640px) {
+  .tech-row {
+    gap: 8px 10px;
+    max-width: 420px;
+  }
+  .tech-item {
+    width: auto;
+    padding: 3px;
+  }
+  .tech-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
