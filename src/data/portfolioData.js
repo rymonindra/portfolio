@@ -6,7 +6,7 @@ export const navLinks = [
   { label: 'Contact', href: '#contact' },
 ]
 
-export const rotatingWords = ['Machine Learning', 'React', 'Python', 'Azure ML']
+export const rotatingWords = ['Machine Learning', 'Computer Vision', 'React', 'Python', 'Azure ML']
 
 export const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/rymonindra' },
@@ -33,6 +33,7 @@ export const techStack = [
   { name: 'CSS3', icon: devicon('css3') },
   { name: 'React', icon: devicon('react') },
   { name: 'PyTorch', icon: devicon('pytorch') },
+  { name: 'OpenCV', icon: devicon('opencv') },
   { name: 'NumPy', icon: devicon('numpy') },
   { name: 'Pandas', icon: devicon('pandas') },
   { name: 'scikit-learn', icon: devicon('scikitlearn') },
@@ -48,18 +49,12 @@ export const techStack = [
 ]
 
 export const skillGroups = [
-  {
-    title: 'Programming',
-    skills: ['Python', 'JavaScript'],
-  },
+  { title: 'Programming', skills: ['Python', 'JavaScript'] },
   {
     title: 'Machine Learning',
-    skills: ['PyTorch', 'NumPy', 'Pandas', 'scikit-learn', 'Matplotlib', 'Data Analysis'],
+    skills: ['Computer Vision', 'Deep Learning', 'PyTorch', 'NumPy', 'Pandas', 'scikit-learn', 'Matplotlib', 'Data Analysis'],
   },
-  {
-    title: 'Web',
-    skills: ['React', 'HTML', 'CSS'],
-  },
+  { title: 'Web', skills: ['React', 'HTML', 'CSS'] },
   {
     title: 'Tools',
     skills: ['Git', 'GitHub', 'VS Code', 'Jupyter', 'Kaggle', 'Node.js', 'Vite', 'Azure ML (learning)'],
@@ -70,14 +65,20 @@ export const projects = [
   {
     title: 'Telecom Churn Prediction',
     description:
-      'Machine learning project predicting which telecom customers will leave. I found a one-year renewal cliff, with 63.7% churn at 11-12 months, and my HistGradientBoosting model reached a ROC-AUC of 0.692.',
+      'Predicts which telecom customers will leave. Found a one-year renewal cliff, with 63.7% churn at 11-12 months. HistGradientBoosting model reached ROC-AUC 0.692.',
     tags: ['Python', 'scikit-learn', 'Machine Learning'],
     link: 'https://github.com/rymonindra/telecom-churn-prediction',
   },
   {
+    title: 'Leaf Disease Classification',
+    description:
+      'Deep learning image classification to identify leaf diseases in bottle gourd, papaya, and tomato plants, applying computer vision to agriculture in Bangladesh.',
+    tags: ['PyTorch', 'Computer Vision', 'Deep Learning'],
+  },
+  {
     title: 'Personal Portfolio Website',
     description:
-      'This portfolio website, built with React and Vite and deployed on GitHub Pages. It presents my skills, projects, and contact information.',
+      'This site, built with React and Vite and deployed on GitHub Pages.',
     tags: ['React', 'Vite', 'CSS'],
     link: 'https://github.com/rymonindra/portfolio',
   },
